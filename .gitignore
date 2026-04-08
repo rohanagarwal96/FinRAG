@@ -1,0 +1,26 @@
+# Backend
+backend/.env
+backend/__pycache__/
+backend/**/__pycache__/
+backend/*.pyc
+backend/chroma_store/
+backend/.venv/
+backend/venv/
+
+# ChromaDB vector store (runtime data — do not commit)
+chroma_store/
+
+# Database (contains user data — do not commit)
+*.db
+*.db-shm
+*.db-wal
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+
+# General
+.DS_Store
+*.log
+Thumbs.db
