@@ -1,5 +1,7 @@
-# Backend
+# ── Backend ──────────────────────────────────────────────────────────────────
 backend/.env
+backend/.env.*
+backend/.env.example
 backend/__pycache__/
 backend/**/__pycache__/
 backend/*.pyc
@@ -7,20 +9,72 @@ backend/chroma_store/
 backend/.venv/
 backend/venv/
 
-# ChromaDB vector store (runtime data — do not commit)
+# ── ChromaDB vector store (runtime data) ─────────────────────────────────────
 chroma_store/
 
-# Database (contains user data — do not commit)
+# ── Database (contains user data) ────────────────────────────────────────────
 *.db
 *.db-shm
 *.db-wal
 
-# Frontend
+# ── Frontend ──────────────────────────────────────────────────────────────────
 frontend/node_modules/
 frontend/dist/
 frontend/.env
+frontend/.env.*
+frontend/.env.example
 
-# General
+# ── Environment files (root-level catch-all) ──────────────────────────────────
+.env
+.env.*
+.env.example
+*.env
+
+# ── Python ────────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# ── Virtual environments ──────────────────────────────────────────────────────
+.venv/
+venv/
+env/
+ENV/
+
+# ── Secrets / credentials / keys ─────────────────────────────────────────────
+*.key
+*.pem
+*.crt
+*.cer
+*.pfx
+*.p12
+secrets.*
+credentials.*
+*_secret*
+*_secrets*
+*api_key*
+
+# ── Claude Code ───────────────────────────────────────────────────────────────
+.claude/
+CLAUDE.md
+.claude_history
+
+# ── GitHub Copilot ────────────────────────────────────────────────────────────
+.github/copilot-instructions.md
+.copilot/
+.copilotignore
+
+# ── IDE / Editor ──────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ── OS ────────────────────────────────────────────────────────────────────────
 .DS_Store
-*.log
 Thumbs.db
+desktop.ini
+*.log
